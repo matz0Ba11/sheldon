@@ -29,7 +29,8 @@ More features coming soon
  git clone https://github.com/matz0Ba11/sheldon.git
  cd Sheldon
  python3 -m venv venv                                                                                                                                
- source venv/bin/activate                                                                                                                             pip install --upgrade pip                                                                                                                            pip install -r requirements.txt
+ source venv/bin/activate                                                                                                                             
+ pip install -r requirements.txt
  python Sheldon.py  
 ```
 ## _ALWAYS Remember:_ You don't screw the roommate agreement, the roommate agreement screws you!
